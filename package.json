@@ -1,0 +1,31 @@
+{
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "dev:check": "tsc --noEmit",
+    "package:eslint": "eslint **/src/**",
+    "package:prettier": "prettier -c **/src/**",
+    "package:oxlint": "oxlint",
+    "package:oxfmt": "oxfmt --check",
+    "package:bump-dependencies": "pnpm up -r -L"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.2.2",
+    "@vitejs/plugin-vue": "^6.0.5",
+    "@vue/eslint-config-typescript": "^14.9.0",
+    "eslint": "^10.8.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-vue": "^10.10.0",
+    "oxfmt": "^0.65.0",
+    "oxlint": "^1.80.0",
+    "oxlint-tsgolint": "^7.0.2001",
+    "tailwindcss": "^4.2.2",
+    "vite": "^8.0.8",
+    "vite-plugin-vue-devtools": "^8.1.1",
+    "vue": "^3.5.32",
+    "vue-eslint-parser": "^10.4.1"
+  }
+}
